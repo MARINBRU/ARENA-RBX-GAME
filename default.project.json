@@ -1,0 +1,24 @@
+{
+  "name": "Cubebound",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Packages": {
+        "$className": "Folder",
+        "Roact": {
+          "$path": "Packages/Roact"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "ByteboundClient": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/ByteboundClient"
+        }
+      }
+    }
+  }
+}
